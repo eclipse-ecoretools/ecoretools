@@ -35,7 +35,7 @@
     </licenses>
 
     <properties>
-        <tycho-version>5.0.3</tycho-version>
+        <tycho-version>5.0.4</tycho-version>
         <tycho.scmUrl>
             scm:git:https://github.com/eclipse-ecoretools/ecoretools.git</tycho.scmUrl>
         <platform>2025-09</platform>
@@ -95,6 +95,7 @@
                 <artifactId>target-platform-configuration</artifactId>
                 <version>${tycho-version}</version>
                 <configuration>
+                    <executionEnvironment>JavaSE-25</executionEnvironment>
                     <target>
                         <artifact>
                             <groupId>org.eclipse.emf.ecoretools</groupId>
